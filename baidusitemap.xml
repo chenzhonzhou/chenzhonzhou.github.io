@@ -1,11 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://chenzhonzhou.github.io/2023/02/26/go-init-han-shu-zhi-xing-shun-xu/</loc>
-    <lastmod>2023-12-03</lastmod>
+    <loc>http://chenzhonzhou.github.io/2022/09/29/redis-shu-ju-qian-yi-gong-ju-redis-shake/</loc>
+    <lastmod>2025-06-25</lastmod>
   </url>
   <url>
-    <loc>http://chenzhonzhou.github.io/2022/09/29/redis-shu-ju-qian-yi-gong-ju-redis-shake/</loc>
+    <loc>http://chenzhonzhou.github.io/2022/12/17/minio-shu-ju-qian-yi/</loc>
+    <lastmod>2025-06-16</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/08/30/linux-bian-yi-openssh-rpm-an-zhuang-bao/</loc>
+    <lastmod>2025-06-16</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2022/12/22/kubeadm-bu-shu-k8s-ji-qun/</loc>
+    <lastmod>2025-02-14</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/01/12/etcd-shu-ju-bei-fen-yu-hui-fu/</loc>
+    <lastmod>2025-02-11</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2017/06/05/docker-chang-yong-ming-ling/</loc>
+    <lastmod>2025-01-24</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/12/24/helm-si-you-cang-ku-bu-shu/</loc>
+    <lastmod>2025-01-02</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/02/29/kubeadm-sheng-ji-k8s-ji-qun-dao-1-24/</loc>
+    <lastmod>2024-12-10</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/11/15/etcd-ji-qun-kai-qi-zhang-hao-ren-zheng/</loc>
+    <lastmod>2024-11-29</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2016/02/11/shi-yong-parted-dui-da-yu-2t-ci-pan-fen-qu/</loc>
+    <lastmod>2024-11-11</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/02/01/kubeadm-geng-xin-k8s-ji-qun-zheng-shu-wei-10-nian/</loc>
+    <lastmod>2024-11-07</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/03/29/nexus-dai-li-npm-yuan/</loc>
+    <lastmod>2024-10-29</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/10/29/k8s-wu-dian-he-rong-ren/</loc>
+    <lastmod>2024-10-29</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/09/09/toml-pei-zhi-wen-jian/</loc>
+    <lastmod>2024-10-23</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/11/25/k8s-shi-yong-glusterfs-chi-jiu-hua-cun-chu/</loc>
+    <lastmod>2024-09-24</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/03/20/nexus-dai-li-pypi-yuan/</loc>
+    <lastmod>2024-09-20</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/03/20/nexus-dai-li-conda-yuan/</loc>
+    <lastmod>2024-09-20</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/09/22/go-shi-yong-go-swagger-sheng-cheng-jie-kou-wen-dang/</loc>
+    <lastmod>2024-03-22</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/02/26/go-init-han-shu-zhi-xing-shun-xu/</loc>
     <lastmod>2023-12-03</lastmod>
   </url>
   <url>
@@ -89,23 +157,7 @@
     <lastmod>2023-12-02</lastmod>
   </url>
   <url>
-    <loc>http://chenzhonzhou.github.io/2019/01/12/etcd-shu-ju-bei-fen-yu-hui-fu/</loc>
-    <lastmod>2023-12-02</lastmod>
-  </url>
-  <url>
     <loc>http://chenzhonzhou.github.io/2022/12/25/k8s-zhong-yun-xing-kafka/</loc>
-    <lastmod>2023-12-02</lastmod>
-  </url>
-  <url>
-    <loc>http://chenzhonzhou.github.io/2022/12/17/minio-shu-ju-qian-yi/</loc>
-    <lastmod>2023-12-02</lastmod>
-  </url>
-  <url>
-    <loc>http://chenzhonzhou.github.io/2023/02/01/kubeadm-geng-xin-k8s-ji-qun-zheng-shu-wei-10-nian/</loc>
-    <lastmod>2023-12-02</lastmod>
-  </url>
-  <url>
-    <loc>http://chenzhonzhou.github.io/2022/12/22/kubeadm-bu-shu-k8s-ji-qun/</loc>
     <lastmod>2023-12-02</lastmod>
   </url>
   <url>
@@ -254,10 +306,6 @@
   </url>
   <url>
     <loc>http://chenzhonzhou.github.io/2022/03/09/linux-sheng-ji-nei-he-ban-ben/</loc>
-    <lastmod>2022-03-16</lastmod>
-  </url>
-  <url>
-    <loc>http://chenzhonzhou.github.io/2017/06/05/docker-chang-yong-ming-ling/</loc>
     <lastmod>2022-03-16</lastmod>
   </url>
   <url>
@@ -1350,10 +1398,6 @@
   </url>
   <url>
     <loc>http://chenzhonzhou.github.io/2015/11/06/windows-bu-kao-bei-shu-ju-zhuan-huan-ci-pan-ge-shi/</loc>
-    <lastmod>2019-11-11</lastmod>
-  </url>
-  <url>
-    <loc>http://chenzhonzhou.github.io/2016/02/11/shi-yong-parted-dui-da-yu-2t-ci-pan-fen-qu/</loc>
     <lastmod>2019-11-11</lastmod>
   </url>
   <url>

@@ -1,1 +1,22 @@
-window,document,$(".highlight").wrap($('<div class="highlight-wrap"></div>')),$(".highlight-wrap").prepend('<button class="btn-copy" data-clipboard-snippet="">  <i class="fa fa-globe"></i><span>copy</span></button>'),new ClipboardJS(".btn-copy",{target:function(t){return t.nextElementSibling}}).on("success",function(t){toastPlug("复制成功!",2e3)});
+/*页面载入完成后，创建复制按钮*/
+!function (e, t, a) {
+  /*code*/
+  var initCopyCode = function(){
+    var copyHtml = '';
+    copyHtml += '<button class="btn-copy" data-clipboard-snippet="">';
+    copyHtml += '  <i class="fa fa-globe"></i><span>copy</span>';
+    copyHtml += '</button>';
+    $(".highlight").wrap($('<div class="highlight-wrap"></div>'));
+    $('.highlight-wrap').prepend(copyHtml);
+    var clipboard = new ClipboardJS('.btn-copy', {
+        target: function(trigger) {
+            return trigger.nextElementSibling;
+        }
+    });
+    /*复制成功提示*/
+    clipboard.on('success', function(e) {
+      toastPlug('复制成功!', 2000)
+    });
+  }
+  initCopyCode();
+}(window, document);
