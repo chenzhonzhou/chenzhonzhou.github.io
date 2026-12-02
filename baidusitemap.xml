@@ -1,6 +1,114 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>http://chenzhonzhou.github.io/2026/04/08/hermes-agent-bu-shu/</loc>
+    <lastmod>2026-08-26</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2022/07/20/rustdesk-fu-wu-bu-shu/</loc>
+    <lastmod>2026-08-21</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/06/24/nacos-ji-qun-bu-shu/</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2025/07/06/es-8-ji-qun-bu-shu/</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2018/09/01/yum-an-zhuang-docker/</loc>
+    <lastmod>2026-08-20</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2020/08/21/xxl-job-ren-wu-diao-du-ping-tai-bu-shu/</loc>
+    <lastmod>2026-08-19</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2025/08/05/redis-pei-zhi-wen-jian-zhong-shi-yong-mi-wen-mi-ma/</loc>
+    <lastmod>2026-08-19</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2020/04/25/supervisor-pei-zhi-pu-tong-yong-hu-qi-dong-jin-cheng/</loc>
+    <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2025/05/12/minio-ji-qun-bu-shu/</loc>
+    <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2018/07/06/redis-cluster-3-zhu-3-cong-shu-ju-fen-pian-ji-qun-bu-shu/</loc>
+    <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2025/05/02/kafka-kraft-mo-shi-bu-shu-bu-yi-lai-zookeeper/</loc>
+    <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/08/18/redis-huan-cun-chuan-tou-ji-chuan-xue-beng/</loc>
+    <lastmod>2026-08-18</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2025/08/09/shell-zhong-shi-yong-jia-mi-mi-ma-fang-wen-mysql-shu-ju-ku/</loc>
+    <lastmod>2026-08-17</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2025/06/12/ji-yu-logstash-he-prometheus-de-ying-yong-yi-chang-ri-zhi-jian-kong-gao-jing-fang-an/</loc>
+    <lastmod>2026-08-17</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/03/20/openresty-pei-zhi-ip-hei-bai-ming-dan-xian-zhi/</loc>
+    <lastmod>2026-08-17</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/03/17/openresty-fu-wu-bian-yi-bu-shu/</loc>
+    <lastmod>2026-08-17</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2020/08/15/linux-wu-li-fu-wu-qi-xi-tong-can-shu-diao-you-zhi-nan/</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2023/08/03/containerd-rong-qi-yun-xing-shi-ming-ling-xiang-jie/</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2026/07/23/kubeasz-chi-xian-arm-ping-tai-bu-shu-k8s-ji-qun/</loc>
+    <lastmod>2026-07-31</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2026/07/27/docker-gou-jian-kua-ping-tai-jing-xiang/</loc>
+    <lastmod>2026-07-31</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/09/07/prometheus-jian-kong-mysql-man-cha-xun/</loc>
+    <lastmod>2026-07-07</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2020/08/02/nfs-tian-jia-fang-huo-qiang-gui-ze/</loc>
+    <lastmod>2026-06-30</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2022/06/16/yun-wei-de-10-fen-zhong-ri-zhi-pai-zhang-fa/</loc>
+    <lastmod>2026-06-16</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2024/05/15/elasticsearch-zhong-wen-ik-fen-ci-qi-an-zhuang-yu-shi-yong/</loc>
+    <lastmod>2026-05-15</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2025/12/27/loki-alloy-grafana-gou-jian-qing-liang-ji-ri-zhi-xi-tong/</loc>
+    <lastmod>2026-03-17</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2025/01/30/k8s-de-san-chong-tan-zhen-readinessprobe-livenessprobe-he-startupprobe/</loc>
+    <lastmod>2025-11-04</lastmod>
+  </url>
+  <url>
+    <loc>http://chenzhonzhou.github.io/2025/05/04/k8s-pei-zhi-jvm-nei-cun-gen-ju-rong-qi-nei-cun-dong-tai-diao-zheng/</loc>
+    <lastmod>2025-11-04</lastmod>
+  </url>
+  <url>
     <loc>http://chenzhonzhou.github.io/2022/09/29/redis-shu-ju-qian-yi-gong-ju-redis-shake/</loc>
     <lastmod>2025-06-25</lastmod>
   </url>
@@ -158,10 +266,6 @@
   </url>
   <url>
     <loc>http://chenzhonzhou.github.io/2022/12/25/k8s-zhong-yun-xing-kafka/</loc>
-    <lastmod>2023-12-02</lastmod>
-  </url>
-  <url>
-    <loc>http://chenzhonzhou.github.io/2020/08/02/nfs-tian-jia-fang-huo-qiang-gui-ze/</loc>
     <lastmod>2023-12-02</lastmod>
   </url>
   <url>
@@ -403,10 +507,6 @@
   <url>
     <loc>http://chenzhonzhou.github.io/2021/12/02/superset-yi-kuan-qing-liang-ji-bi-gong-ju/</loc>
     <lastmod>2021-12-03</lastmod>
-  </url>
-  <url>
-    <loc>http://chenzhonzhou.github.io/2018/09/01/yum-an-zhuang-docker/</loc>
-    <lastmod>2021-12-02</lastmod>
   </url>
   <url>
     <loc>http://chenzhonzhou.github.io/2021/11/30/olap-ru-he-xuan-xing/</loc>
@@ -655,10 +755,6 @@
   <url>
     <loc>http://chenzhonzhou.github.io/2020/12/14/kali-shen-tou-ce-shi/</loc>
     <lastmod>2020-12-15</lastmod>
-  </url>
-  <url>
-    <loc>http://chenzhonzhou.github.io/2020/08/21/xxl-job-ren-wu-diao-du-ping-tai-bu-shu/</loc>
-    <lastmod>2020-12-14</lastmod>
   </url>
   <url>
     <loc>http://chenzhonzhou.github.io/2020/11/19/prometheus-process-exporter-jian-kong-fu-wu-jin-cheng/</loc>
